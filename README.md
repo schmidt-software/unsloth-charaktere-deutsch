@@ -17,10 +17,7 @@ Six original German-language character cards in the Character Card V2 format, ea
 
 ## Files
 
-Each card comes as two files:
-
-- `NN-name.png`: avatar with the card data embedded (`chara` text chunk), for importing
-- `NN-name.json`: the same card data without the image, for reading and editing
+Each card is a single PNG file (`NN-name.png`): the avatar with the complete card data as Base64 JSON in the `chara` text chunk.
 
 ## Usage
 
@@ -32,7 +29,7 @@ Other programs that read Character Card V2 from PNG files should work too. This 
 
 ## Adding cards
 
-Add `NN-name.png` and `NN-name.json` with the same card data, and add a row to both READMEs. If you change a JSON file, the PNG card has to be rebuilt as well.
+Add the PNG card as `NN-name.png` and add a row to both READMEs.
 
 ## How the cards were made
 

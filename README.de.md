@@ -17,10 +17,7 @@ Sechs eigens verfasste deutsche Charakterkarten im Format Character Card V2, jew
 
 ## Dateien
 
-Zu jeder Karte gibt es zwei Dateien:
-
-- `NN-name.png`: Avatar mit eingebetteten Kartendaten (Textchunk `chara`), zum Importieren
-- `NN-name.json`: dieselben Kartendaten ohne Bild, zum Lesen und Bearbeiten
+Jede Karte ist eine einzelne PNG-Datei (`NN-name.png`): der Avatar mit den vollständigen Kartendaten als Base64-JSON im Textchunk `chara`.
 
 ## Verwenden
 
@@ -32,7 +29,7 @@ Andere Programme, die Character Card V2 als PNG lesen, sollten ebenfalls funktio
 
 ## Neue Karten hinzufügen
 
-Lege `NN-name.png` und `NN-name.json` mit denselben Kartendaten ab und ergänze in beiden READMEs eine Zeile. Wenn du eine JSON-Datei änderst, muss auch die PNG-Karte neu erstellt werden.
+Lege die PNG-Karte als `NN-name.png` ab und ergänze in beiden READMEs eine Zeile.
 
 ## Entstehung
 
