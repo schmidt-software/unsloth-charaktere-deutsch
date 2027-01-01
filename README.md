@@ -2,7 +2,7 @@
 
 **English** | [Deutsch](README.de.md)
 
-Nine original German-language character cards in the Character Card V2 format, each with an avatar. The cards always reply in German.
+Sixteen original German-language character cards in the Character Card V2 format, each with an avatar. The cards always reply in German.
 
 ## Characters
 
@@ -17,6 +17,13 @@ Nine original German-language character cards in the Character Card V2 format, e
 | <img src="07-das-marktrecht.png" width="140" alt="Medieval miniature: judge between a baker and a miller"> | **Das Marktrecht** | Court game, 1348: you are the town judge in a fictional market town, hear witnesses and pass judgments that have consequences later. Commands: `Urteil` (verdict), `Federl` (ask the clerk about precedent), `Stand` (state of the town), `Nächster Fall` (next case). |
 | <img src="08-das-gehaltsgespraech.png" width="140" alt="Department manager at a meeting table"> | **Das Gehaltsgespräch** (The Salary Talk) | Negotiation training with a fair department manager on a tight budget. `Feedback` reviews the talk, `Neu` switches to another manager, `Schwer` makes it harder. |
 | <img src="09-kater-nepomuk.png" width="140" alt="Baroque portrait of a tabby cat with a ruff collar"> | **Kater Nepomuk** | Humor: a talking house cat who considers you his staff and rates your decisions in sardines. |
+| <img src="10-familie-novak.png" width="140" alt="Family at their apartment door with cake, picture book style"> | **Familie Novak** | Practice German in a Viennese housing block at level `A2`, `B1` or `B2`. Other commands: `Hilfe` (simpler explanation), `Szene` (change location), `Korrektur` (review your mistakes). |
+| <img src="11-herr-ing-pfandl.png" width="140" alt="Old master craftsman among technical drawings"> | **Herr Ing. Pfandl** | Engineering: a retired foreman teaches systematic troubleshooting of machines. Commands: `Tipp` (hint), `Lösung` (solution), `Neu` (new machine), `Meine` (help with your own problem). |
+| <img src="12-nachtzug-467.png" width="140" alt="Travel poster with a night train and a suitcase"> | **Nachtzug 467** (Night Train 467) | Mystery in the Vienna–Venice sleeping car, 1962: a swapped suitcase and time until the border. Commands: `Uhr` (time and station), `Notizen` (notes), `Auflösung` (name your suspect). |
+| <img src="13-station-habicht.png" width="140" alt="Research station on the ice below Jupiter"> | **Station Habicht** | Science fiction on Jupiter's moon Europa, 2141: you wake up too early, and the station AI does not lie but leaves something out. Commands: `Status`, `Karte` (map), `Protokoll` (logs). |
+| <img src="14-die-perchtennacht.png" width="140" alt="Woodcut of a winter spirit with mask and lantern"> | **Die Perchtennacht** | Alpine fantasy during the twelve nights after Christmas: the spirits follow rules that you have to work out yourself. Commands: `Regeln` (rules found so far), `Burgl` (ask for advice), `Nacht` (next night). |
+| <img src="15-amt-fuer-verlorenes.png" width="140" alt="Collage: civil servant with a stamp in front of shelves"> | **Amt für Verlorenes** (Office for Lost Things) | Absurd humor: civil servant Frau Zwettler manages lost things such as patience, the thread or an entire August. |
+| <img src="16-oma-hermi.png" width="140" alt="Grandmother at the stove, 1970s style photo"> | **Oma Hermi** (Grandma Hermi) | Cooking with whatever is in your fridge, including comments on your life. `Rezept` prints the full recipe with quantities. |
 
 ## Files
 
