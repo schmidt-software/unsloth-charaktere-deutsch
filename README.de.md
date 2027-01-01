@@ -2,7 +2,7 @@
 
 [English](README.md) | **Deutsch**
 
-Sechs eigens verfasste deutsche Charakterkarten im Format Character Card V2, jeweils mit Avatar. Die Karten antworten immer auf Deutsch.
+Neun eigens verfasste deutsche Charakterkarten im Format Character Card V2, jeweils mit Avatar. Die Karten antworten immer auf Deutsch.
 
 ## Charaktere
 
@@ -14,6 +14,9 @@ Sechs eigens verfasste deutsche Charakterkarten im Format Character Card V2, jew
 | <img src="04-anton-krail.png" width="140" alt="Hagerer Detektiv im Wintermantel, schwarzweiß"> | **Anton Krail** | Krimi: Privatdetektiv in Wien, 1927. Du ermittelst mit ihm gemeinsam zu einem Todesfall in einer Theaterloge. |
 | <img src="05-frau-brandl.png" width="140" alt="Ernste Frau mit Schal am Telefon"> | **Frau Brandl** | Gesprächstraining für den Kundendienst: eine verärgerte Kundin, deren Heizung ausgefallen ist. `Feedback` wertet das Gespräch aus, `Neu` startet eine andere Lage. |
 | <img src="06-dr-irma-lenz.png" width="140" alt="Professorin mit grauen Locken und zwei Brillen"> | **Dr. Irma Lenz** | Sparringspartnerin: Die emeritierte Logikprofessorin aus Graz prüft deine Ideen, Pläne und Meinungen. |
+| <img src="07-das-marktrecht.png" width="140" alt="Mittelalterliche Buchmalerei: Richter zwischen Bäckerin und Müller"> | **Das Marktrecht** | Gerichtsspiel, 1348: Du bist Stadtrichter in einem erfundenen Markt, hörst Zeugen und fällst Urteile, die später Folgen haben. Befehle: `Urteil`, `Federl`, `Stand`, `Nächster Fall`. |
+| <img src="08-das-gehaltsgespraech.png" width="140" alt="Abteilungsleiterin am Besprechungstisch"> | **Das Gehaltsgespräch** | Verhandlungstraining mit einer fairen Abteilungsleiterin und knappem Budget. `Feedback` wertet aus, `Neu` wechselt die Führungskraft, `Schwer` verschärft die Lage. |
+| <img src="09-kater-nepomuk.png" width="140" alt="Barockporträt eines getigerten Katers mit Halskrause"> | **Kater Nepomuk** | Humor: sprechender Hauskater, der dich für sein Personal hält und deine Entscheidungen in Sardinen bewertet. |
 
 ## Dateien
 

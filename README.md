@@ -2,7 +2,7 @@
 
 **English** | [Deutsch](README.de.md)
 
-Six original German-language character cards in the Character Card V2 format, each with an avatar. The cards always reply in German.
+Nine original German-language character cards in the Character Card V2 format, each with an avatar. The cards always reply in German.
 
 ## Characters
 
@@ -14,6 +14,9 @@ Six original German-language character cards in the Character Card V2 format, ea
 | <img src="04-anton-krail.png" width="140" alt="Gaunt detective in a winter coat, black and white"> | **Anton Krail** | Crime: a private detective in Vienna, 1927. You work with him on a death in a theater box. |
 | <img src="05-frau-brandl.png" width="140" alt="Stern woman with a scarf on the phone"> | **Frau Brandl** | Conversation training for customer service: an angry customer whose heating has failed. `Feedback` reviews the conversation, `Neu` starts a different situation. |
 | <img src="06-dr-irma-lenz.png" width="140" alt="Professor with grey curls and two pairs of glasses"> | **Dr. Irma Lenz** | Sparring partner: a retired professor of logic from Graz who tests your ideas, plans and opinions. |
+| <img src="07-das-marktrecht.png" width="140" alt="Medieval miniature: judge between a baker and a miller"> | **Das Marktrecht** | Court game, 1348: you are the town judge in a fictional market town, hear witnesses and pass judgments that have consequences later. Commands: `Urteil` (verdict), `Federl` (ask the clerk about precedent), `Stand` (state of the town), `Nächster Fall` (next case). |
+| <img src="08-das-gehaltsgespraech.png" width="140" alt="Department manager at a meeting table"> | **Das Gehaltsgespräch** (The Salary Talk) | Negotiation training with a fair department manager on a tight budget. `Feedback` reviews the talk, `Neu` switches to another manager, `Schwer` makes it harder. |
+| <img src="09-kater-nepomuk.png" width="140" alt="Baroque portrait of a tabby cat with a ruff collar"> | **Kater Nepomuk** | Humor: a talking house cat who considers you his staff and rates your decisions in sardines. |
 
 ## Files
 
