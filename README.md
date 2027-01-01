@@ -81,7 +81,7 @@ Add the PNG card as `NN-name.png` and a small preview as `previews/NN-name.jpg`,
 
 ## How the cards were made
 
-The texts were created with Claude, and the avatars were generated with Qwen-Image-2.1 in Unsloth Studio. All people and companies are fictional. This is not an official Unsloth project.
+The texts were created with Claude, and the avatars were generated with Qwen-Image-2.1 in Unsloth Studio. All people and companies are fictional. Any resemblance to real persons, living or dead, is purely coincidental and unintended. This applies to names, texts and avatars. This is not an official Unsloth project.
 
 ## License
 

@@ -81,7 +81,7 @@ Lege die PNG-Karte als `NN-name.png` und ein kleines Vorschaubild als `previews/
 
 ## Entstehung
 
-Die Texte wurden mit Claude erstellt, die Avatare mit Qwen-Image-2.1 in Unsloth Studio generiert. Alle Personen und Firmen sind erfunden. Dies ist kein offizielles Projekt von Unsloth.
+Die Texte wurden mit Claude erstellt, die Avatare mit Qwen-Image-2.1 in Unsloth Studio generiert. Alle Personen und Firmen sind erfunden. Ähnlichkeiten mit realen Personen, lebend oder verstorben, sind rein zufällig und nicht beabsichtigt. Das gilt für Namen, Texte und Avatare. Dies ist kein offizielles Projekt von Unsloth.
 
 ## Lizenz
 
